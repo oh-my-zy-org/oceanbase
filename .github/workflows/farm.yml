@@ -25,7 +25,7 @@ env:
 jobs:
   farm-setup:
     name: setup
-    if: ${{ github.repository_owner == 'oceanbase' && (github.event_name != 'pull_request' || !github.event.pull_request.draft) }}
+    if: ${{ github.repository == 'oh-my-zy-org/oceanbase' && (github.event_name != 'pull_request' || !github.event.pull_request.draft) }}
     runs-on: arc-runner-k8s-ci-org-test
     container:
       image: ob-actions-runner-worker:0.0.3
